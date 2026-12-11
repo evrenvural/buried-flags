@@ -6,8 +6,8 @@ Buried Flags is a single-player game that plays offline. This policy explains wh
 
 ## Your game stays on your device
 
-Your progress (gold, flags, upgrades, settings, language) is saved only on your device. It is not sent to us or to
-anyone else, and deleting the game deletes it.
+Your progress (gold, flags, upgrades, settings, language) is saved only on your device, and deleting the game deletes
+it. Only the few numbers listed under "Anonymous statistics" ever leave it.
 
 ## Purchases
 
@@ -22,13 +22,27 @@ in-app purchases for apps. RevenueCat receives:
 - technical information that comes with each request, such as the app and system versions, the device's language and
   App Store country, and your IP address.
 
-RevenueCat uses this only to check and restore purchases for us. Its privacy policy:
+RevenueCat uses this to check and restore purchases for us, and to show us sales figures. Its privacy policy:
 <https://www.revenuecat.com/privacy>.
+
+## Anonymous statistics
+
+To see how the game is played and to find its errors, the game sends anonymous statistics to Aptabase, an analytics
+service that collects no personal data. Aptabase receives:
+
+- moments of the game, such as opening it, reaching a new dig region or starting an expedition, with a few numbers from
+  your progress (for example how many countries are on your map) and the game's language,
+- when the game hits an error, a report of what went wrong in its code,
+- the app version and the system name and version,
+- your IP address, which Aptabase uses only to work out your country and region, and doesn't store.
+
+No identifier for you or your device is sent, so the statistics can't be linked to you, and sessions from different
+days can't be linked to each other. Aptabase's privacy policy: <https://aptabase.com/legal/privacy>.
 
 ## What we don't do
 
-The game has no accounts, ads or analytics, and doesn't track you across other apps or websites. We don't sell or share
-personal information.
+The game has no accounts or ads, and doesn't track you across other apps or websites. We don't sell or share personal
+information.
 
 ## Children
 
@@ -59,8 +73,8 @@ Buried Flags çevrimdışı oynanan, tek oyunculu bir oyundur. Bu politika oyunu
 
 ## Oyunun cihazında kalır
 
-İlerlemen (altın, bayraklar, geliştirmeler, ayarlar, dil) yalnızca cihazına kaydedilir. Bize ya da başka birine
-gönderilmez; oyunu silersen o da silinir.
+İlerlemen (altın, bayraklar, geliştirmeler, ayarlar, dil) yalnızca cihazına kaydedilir; oyunu silersen o da silinir.
+Cihazından yalnızca "Anonim istatistikler" bölümündeki birkaç sayı çıkar.
 
 ## Satın alımlar
 
@@ -74,13 +88,27 @@ hizmet olan RevenueCat, Inc.'i kullanır. RevenueCat şunları alır:
 - App Store'un bildirdiği şekliyle bu oyundaki satın alımların,
 - her istekle gelen teknik bilgiler: uygulama ve sistem sürümü, cihazın dili ve App Store ülkesi, IP adresin gibi.
 
-RevenueCat bunları yalnızca bizim için satın alımları doğrulamak ve geri yüklemek için kullanır. Gizlilik politikası:
-<https://www.revenuecat.com/privacy>.
+RevenueCat bunları bizim için satın alımları doğrulamak, geri yüklemek ve bize satış rakamlarını göstermek için
+kullanır. Gizlilik politikası: <https://www.revenuecat.com/privacy>.
+
+## Anonim istatistikler
+
+Oyunun nasıl oynandığını görmek ve hatalarını bulmak için oyun, kişisel veri toplamayan bir analiz hizmeti olan
+Aptabase'e anonim istatistikler gönderir. Aptabase şunları alır:
+
+- oyunun açılması, yeni bir kazı bölgesine ulaşılması ya da bir seferin başlaması gibi anlar; bunlarla birlikte
+  ilerlemenden birkaç sayı (örneğin haritandaki ülke sayısı) ve oyunun dili,
+- oyunda bir hata olursa, kodda neyin ters gittiğini anlatan bir rapor,
+- uygulama sürümü, sistemin adı ve sürümü,
+- IP adresin; Aptabase bunu yalnızca ülkeni ve bölgeni bulmak için kullanır ve saklamaz.
+
+Senin ya da cihazının kimliği gönderilmez; bu yüzden istatistikler sana bağlanamaz, farklı günlerdeki oturumlar da
+birbirine bağlanamaz. Aptabase'in gizlilik politikası: <https://aptabase.com/legal/privacy>.
 
 ## Yapmadıklarımız
 
-Oyunda hesap, reklam ya da analitik yoktur; seni başka uygulamalarda veya sitelerde izlemez. Kişisel bilgileri satmayız
-ve paylaşmayız.
+Oyunda hesap ya da reklam yoktur; seni başka uygulamalarda veya sitelerde izlemez. Kişisel bilgileri satmayız ve
+paylaşmayız.
 
 ## Çocuklar
 
